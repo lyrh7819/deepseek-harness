@@ -8,7 +8,7 @@
 
 import { describe, expect, it } from 'vitest'
 import { Context } from '@deepseek-ai/cordis'
-import { CallId } from '@deepseek-ai/dsh-llm'
+import { ToolCallId } from '@deepseek-ai/dsh-llm'
 import SystemPrompt from '@deepseek-ai/dsh-system-prompt'
 import ToolRuntime, { defineContentToolFixture, type ToolExecutionResult, type ToolExecutionInput } from '@deepseek-ai/dsh-tools'
 import SessionStore, { Session, SessionId } from '@deepseek-ai/dsh-session'
@@ -61,7 +61,7 @@ async function run(
   }
   const { agent } = agentOf(ctx)
   const result = await ctx.tools.execute({
-    callId: CallId('c1'), name, arguments: {}, signal: new AbortController().signal, agent,
+    callId: ToolCallId('c1'), name, arguments: {}, signal: new AbortController().signal, agent,
   } as ToolExecutionInput)
   return { result, asked }
 }

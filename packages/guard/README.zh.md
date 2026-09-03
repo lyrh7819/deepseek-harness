@@ -9,12 +9,6 @@ kind: "package-group"
 
 ## 概述
 
-| 包 | 职责 | ctx key |
-|---|---|---|
-| [`repeat-tool-reminder/`](repeat-tool-reminder/README.zh.md) | 针对重复工具调用的建议性提醒 | 监听工具和 agent 事件 |
-| [`timeout-policy/`](timeout-policy/README.zh.md) | 以部署策略形式设置单次工具调用截止时间 | 注册 `tools/execute` 监听器 |
-| [`tool-approval/`](tool-approval/README.zh.md) | 将配置的工具调用路由到审批缝 | 注册 `tools/pre-execute` 监听器 |
-
 `guard/` 组通过监视两种常见失败模式来保持 agent loop（智能体循环）高效。`repeat-tool-reminder` 会在模型重复完全相同的工具调用时提醒它改变方法或结束任务，让卡住的循环不再浪费时间和 token。`timeout-policy` 为声明了限时的工具调用设置时间上限，让挂起的调用向模型返回清晰的超时错误，而不是拖住整个会话。两者都随 `dsh` base 组合默认启用；组合可以调优或移除它们。
 
 ## 目录
@@ -34,6 +28,7 @@ kind: "package-group"
 |---|---|
 | [`repeat-tool-reminder/`](repeat-tool-reminder/README.zh.md) | 在模型重复相同工具调用时提醒它，使其改变方法或结束任务 |
 | [`timeout-policy/`](timeout-policy/README.zh.md) | 为声明了限时的工具调用设置超时，让模型得到清晰错误而不是无限等待 |
+| [`tool-approval/`](tool-approval/README.zh.md) | 将配置的工具调用路由到审批流程 |
 
 -----
 

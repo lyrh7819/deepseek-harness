@@ -393,6 +393,12 @@
         thresholds: [3, 5, 8]
         argumentsPreviewChars: 500
 
+    # Approval gate for state-changing tool calls. Ships INERT by default
+    # (an empty `include`): a deployment opts in by naming its own tools in
+    # `include` (the web profile gates the netops setter as an example).
+    - id: tool-approval
+      name: '@deepseek-ai/dsh-tool-approval'
+
     # Every mode enables the stable model-facing web_search tool. DeepSeek search
     # resolves the same DEEPSEEK_API_KEY credential the Models page manages for
     # chat, at each search; its Messages endpoint is separate from the

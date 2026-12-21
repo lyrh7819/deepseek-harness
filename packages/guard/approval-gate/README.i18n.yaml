@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/guard/approval-gate/README.md
+/:
+  en: 4b2978f834cd6596
+  zh: 0358067bdbf43878
+/deepseek-ai-dsh-approval-gate:
+  en: 609c0d7df17e0551
+  zh: 91aaa595269ed3d0
+/deepseek-ai-dsh-approval-gate/summary:
+  en: 46af7e2f63bd2bf3
+  zh: b4eb265251f44188
+/deepseek-ai-dsh-approval-gate/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/deepseek-ai-dsh-approval-gate/use-this-package:
+  en: 9fe98682df8ca76b
+  zh: 43c71c37180da1ec
+/deepseek-ai-dsh-approval-gate/use-this-package/when-to-choose-it:
+  en: 8a68852b816d688e
+  zh: 751ca1d63dce628e
+/deepseek-ai-dsh-approval-gate/use-this-package/minimal-configuration:
+  en: f36c835bd966da3c
+  zh: adcb9dd0015c4fcf
+/deepseek-ai-dsh-approval-gate/understand-the-implementation:
+  en: 54874913310500e5
+  zh: 8e501f0ba22589ec
+/deepseek-ai-dsh-approval-gate/understand-the-implementation/source-map:
+  en: 75fbb264d02bf28f
+  zh: 4b017e5e142c7768
+/deepseek-ai-dsh-approval-gate/further-exploration:
+  en: a675338d6d247fe9
+  zh: 44ffa0755ef115f5
+/deepseek-ai-dsh-approval-gate/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-approval-gate/model-experience/conditional-tool-result:
+  en: 7877631ca859b191
+  zh: 6b88f1e315e6d47b
+/deepseek-ai-dsh-approval-gate/model-experience/conditional-tool-result/what-the-model-sees:
+  en: 0ea914ca365df99c
+  zh: c81efd8c55fa8afd
+/deepseek-ai-dsh-approval-gate/model-experience/conditional-tool-result/token-effect:
+  en: 0ee546f0e53e4554
+  zh: 4f8f1bfea82e9eec
+/deepseek-ai-dsh-approval-gate/model-experience/conditional-tool-result/kv-cache-effect:
+  en: b301242241acaaf7
+  zh: d02a3b97de32d321
+/deepseek-ai-dsh-approval-gate/known-limitations-and-deferred-work:
+  en: 056dcb24adc32127
+  zh: d2ffe88e2857f15e
+/deepseek-ai-dsh-approval-gate/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

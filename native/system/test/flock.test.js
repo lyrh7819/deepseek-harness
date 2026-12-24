@@ -15,6 +15,8 @@ import { loadFlockBinding } from './fixtures/flock-binding.js';
 const posix = process.platform === 'linux' || process.platform === 'darwin';
 const timeout = 120_000;
 const nativeOnly = { timeout, skip: posix ? false : 'The flock addon requires Linux or macOS' };
+const libcProbe = process.platform === 'linux' && typeof process.report.excludeNetwork === 'boolean';
+const libcProbeOnly = { timeout, skip: libcProbe ? false : 'Linux libc detection needs report excludeNetwork support' };
 
 function resources(t) {
   const disposers = [];
@@ -186,6 +188,12 @@ for (const platform of ['win32', 'freebsd']) {
     cleanExit(await child.waitForExit());
   });
 }
+
+test('libc detection excludes report network data and restores it', libcProbeOnly, async (t) => {
+  const scope = resources(t);
+  const child = await childFixture(t, scope, 'flock-report.js', [scope.file]);
+  cleanExit(await child.waitForExit());
+});
 
 test('acquisition resolves asynchronously to void and the same fd can reacquire', nativeOnly, async (t) => {
   const scope = resources(t);
